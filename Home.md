@@ -1,2 +1,1 @@
-![Alt Text]( https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Calabi_yau_formatted.svg/1280px-Calabi_yau_formatted.svg.png)
-
+![Alt Text](https://steemitimages.com/DQmaH4sx698CSs38fncFv48MVCCB8f9u1JjjZ6D43uG7Hmj/voronoi-space-gif-1.gif)
