@@ -1,0 +1,1 @@
+# saṃskṛta: "well prepared, pure and perfect, polished, sacred"
