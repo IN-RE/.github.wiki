@@ -1,1 +1,0 @@
-# ʿīvrīt: "from the other side [of the river desert]”
