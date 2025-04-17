@@ -1,1 +1,1 @@
-![](https://upload.wikimedia.org/wikipedia/commons/e/ea/Houghton_EC_F6707_B638p_v.1_-_Robert_Fludd%2C_Utriusque_Cosmi.jpg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Da_Vinci_Vitruve_Luc_Viatour_%28cropped%29.jpg/960px-Da_Vinci_Vitruve_Luc_Viatour_%28cropped%29.jpg)
