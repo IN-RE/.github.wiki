@@ -1,1 +1,1 @@
-![Alt Text](https://steemitimages.com/DQmaH4sx698CSs38fncFv48MVCCB8f9u1JjjZ6D43uG7Hmj/voronoi-space-gif-1.gif)
+![](https://upload.wikimedia.org/wikipedia/commons/e/ea/Houghton_EC_F6707_B638p_v.1_-_Robert_Fludd%2C_Utriusque_Cosmi.jpg)
